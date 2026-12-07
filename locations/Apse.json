@@ -4706,7 +4706,7 @@
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            " "
+                            "$canReachCrimsonUnderground"
                         ],
                         "sections": [
                             {
@@ -4732,7 +4732,7 @@
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            " "
+                            "$canReachCrimsonUnderground"
                         ],
                         "sections": [
                             {
@@ -4758,7 +4758,7 @@
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            " "
+                            "$canReachCrimsonUnderground"
                         ],
                         "sections": [
                             {
@@ -4784,7 +4784,7 @@
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            " "
+                            "$canReachCrimsonUnderground"
                         ],
                         "sections": [
                             {
@@ -4810,7 +4810,7 @@
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            " "
+                            "$canReachCrimsonUnderground"
                         ],
                         "sections": [
                             {
@@ -4836,7 +4836,7 @@
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            " "
+                            "$canReachCrimsonUnderground"
                         ],
                         "sections": [
                             {
@@ -4862,7 +4862,7 @@
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            " "
+                            "$canReachCrimsonUnderground"
                         ],
                         "sections": [
                             {
