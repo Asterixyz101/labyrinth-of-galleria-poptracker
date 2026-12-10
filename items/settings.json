@@ -1,0 +1,8 @@
+[
+    {
+        "name" : "Act 2 Enabled",
+        "type" : "toggle",
+        "codes": "act2toggle",
+        "img": "images/settings/act2toggle.png"
+    }
+]

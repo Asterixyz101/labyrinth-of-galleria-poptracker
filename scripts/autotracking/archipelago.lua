@@ -220,6 +220,17 @@ local function PreOnClear()
     end
 end
 
+--function for setting if act 2 is enabled
+function checkAct2(slot_data)
+    local act2toggle = Tracker:FindObjectForCode("act2toggle")
+    if slot_data["Act_2_Enabled"] == 0
+        act2toggle.Active = false
+    else
+        act2toggle.Active = true
+    end
+end
+
+
 ---function that gets called when the pack connects to an AP server
 ---@param slot_data? table Slotdata send from AP server for the specific user/slot
 function OnClear(slot_data)
@@ -299,6 +310,9 @@ function OnClear(slot_data)
         Archipelago:SetNotify({HINTS_ID})
         Archipelago:Get({HINTS_ID})
     end
+
+
+
     ScriptHost:AddOnFrameHandler("load handler", OnFrameHandler)
     MANUAL_CHECKED = true
 end

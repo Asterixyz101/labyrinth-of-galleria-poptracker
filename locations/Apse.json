@@ -1585,7 +1585,9 @@
                             {
                                 "name": "",
                                 "access_rules": [],
-                                "visibility_rules": [],
+                                "visibility_rules": [
+                                    "act2toggle"
+                                ],
                                 "item_count": 1
                             }
                         ],
@@ -5269,7 +5271,9 @@
                             {
                                 "name": "",
                                 "access_rules": [],
-                                "visibility_rules": [],
+                                "visibility_rules": [
+                                    "act2toggle"
+                                ],
                                 "item_count": 1
                             }
                         ],
@@ -5867,7 +5871,9 @@
                             {
                                 "name": "",
                                 "access_rules": [],
-                                "visibility_rules": [],
+                                "visibility_rules": [
+                                    "act2toggle"
+                                ],
                                 "item_count": 1
                             }
                         ],
@@ -6268,7 +6274,9 @@
                             {
                                 "name": "",
                                 "access_rules": [],
-                                "visibility_rules": [],
+                                "visibility_rules": [
+                                    "act2toggle"
+                                ],
                                 "item_count": 1
                             }
                         ],
@@ -7365,7 +7373,9 @@
                             {
                                 "name": "",
                                 "access_rules": [],
-                                "visibility_rules": [],
+                                "visibility_rules": [
+                                    "act2toggle"
+                                ],
                                 "item_count": 1
                             }
                         ],
