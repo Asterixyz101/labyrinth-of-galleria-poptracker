@@ -1,7 +1,7 @@
 function canReachGrandNecrohall()
     return ALL(canReachIndigoWaterway3(),HAS("cursedswampswimming",1),
-        HAS("progressivetalisman",4),HAS("progressiveapse",10),
-        HAS("progressivenarthex",7),HAS("progressivechancel",1))
+        HAS("progressivetalisman",4),canReachApseInnermost(),
+        canReachNarthexB7(),HAS("progressivechancel",1))
 end
 
 function canReachNecrohallLower()
