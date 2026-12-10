@@ -311,7 +311,7 @@ function OnClear(slot_data)
         Archipelago:Get({HINTS_ID})
     end
 
-
+    checkAct2(slot_data)
 
     ScriptHost:AddOnFrameHandler("load handler", OnFrameHandler)
     MANUAL_CHECKED = true
