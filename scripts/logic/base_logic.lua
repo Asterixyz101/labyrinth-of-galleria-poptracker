@@ -11,13 +11,13 @@
 --
 
 function hasSuspiciousChestKey()
-    return false
+    return ALL(HAS("act2toggle"),HAS("suspiciouschestkey",1))
 end
 
 function hasAshenChestKey()
-    return false
+    return ALL(HAS("act2toggle"),HAS("ashenchestkey",1))
 end
 
 function hasNarthexChestKeyII()
-    return false
+    return ALL(HAS("act2toggle"),HAS("narthexchestkeyii",1))
 end
