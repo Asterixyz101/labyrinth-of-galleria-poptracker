@@ -72,7 +72,7 @@
         "type": "consumable",
         "img": "images/items/witch_petition/blue_tag.png",
         "min_quantity": 0,
-        "max_quantity": 3,
+        "max_quantity": 4,
         "increment": 1,
         "decrement": 1,
         "initial_quantity": 0,
