@@ -223,7 +223,7 @@ end
 --function for setting if act 2 is enabled
 function checkAct2(slot_data)
     local act2toggle = Tracker:FindObjectForCode("act2toggle")
-    if slot_data["Act_2_Enabled"] == 0
+    if slot_data["Act_2_Enabled"] == 0 then
         act2toggle.Active = false
     else
         act2toggle.Active = true
