@@ -283,13 +283,15 @@
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            " "
+                            "$hasAshenChestKey"
                         ],
                         "sections": [
                             {
                                 "name": "",
                                 "access_rules": [],
-                                "visibility_rules": [],
+                                "visibility_rules": [
+                                    "act2toggle"
+                                ],
                                 "item_count": 1
                             }
                         ],
@@ -595,7 +597,7 @@
                         "chest_opened_img": "/images/items/open.png",
                         "overlay_background": "#000000",
                         "access_rules": [
-                            " "
+                            "$hasSuspiciousChestKey"
                         ],
                         "sections": [
                             {
